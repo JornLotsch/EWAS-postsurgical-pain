@@ -1,0 +1,9 @@
+"Analysis","nSites","TermsTested","TermsFDR05","TopTerm","TopTerm_p","TopTerm_FDR"
+"All_GO",456,21304,28,"positive regulation of lymphocyte activation",7.75e-08,0.000869
+"All_KEGG",456,373,6,"Natural killer cell mediated cytotoxicity",5.01e-05,0.0187
+"NotCellAssoc_GO",168,21304,0,"negative regulation of glomerular filtration",0.000227,1
+"NotCellAssoc_KEGG",168,373,0,"Asthma",0.0126,1
+"Decrease_GO",314,21304,29,"lymphocyte activation",2.1e-08,0.000196
+"Decrease_KEGG",314,373,13,"Natural killer cell mediated cytotoxicity",1.11e-05,0.00413
+"Increase_GO",142,21304,0,"cytosol",0.000158,1
+"Increase_KEGG",142,373,0,"Staphylococcus aureus infection",0.00933,1

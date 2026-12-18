@@ -1,0 +1,6 @@
+"Step","Removed","Remaining"
+"Start",NA,865859
+"(i) >20% missing (incl. outliers)",833,865026
+"(ii) non-variable",219750,645276
+"(iii) |delta beta| < 0.05",640752,4524
+"(iv) |rho| > 0.9",397,4127

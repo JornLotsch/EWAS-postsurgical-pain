@@ -1,0 +1,29 @@
+"Question","CellType","Effect","p","FDR"
+"Q1: NP vs no NP, first sample","B",-0.0033,0.624,0.874
+"Q1: NP vs no NP, first sample","NK",-0.0065,0.225,0.721
+"Q1: NP vs no NP, first sample","CD4T",-0.0195,0.984,0.984
+"Q1: NP vs no NP, first sample","CD8T",0.0081,0.125,0.721
+"Q1: NP vs no NP, first sample","Mono",-0.0047,0.549,0.874
+"Q1: NP vs no NP, first sample","Neutro",0.0137,0.885,0.984
+"Q1: NP vs no NP, first sample","Eosino",0,0.309,0.721
+"Q2: second vs first sample","B",0.0071,0.00113,0.00158
+"Q2: second vs first sample","NK",0.0165,0.000348,0.000609
+"Q2: second vs first sample","CD4T",-0.0132,0.161,0.188
+"Q2: second vs first sample","CD8T",0.0266,1.51e-06,1.06e-05
+"Q2: second vs first sample","Mono",0.0155,3.29e-06,1.15e-05
+"Q2: second vs first sample","Neutro",-0.0628,0.000221,0.000516
+"Q2: second vs first sample","Eosino",0,1,1
+"Q3: change, NP vs no NP","B",0.0145,0.117,0.795
+"Q3: change, NP vs no NP","NK",-0.0102,0.397,0.795
+"Q3: change, NP vs no NP","CD4T",-0.0022,0.568,0.795
+"Q3: change, NP vs no NP","CD8T",-0.0211,0.262,0.795
+"Q3: change, NP vs no NP","Mono",-0.0022,0.842,0.982
+"Q3: change, NP vs no NP","Neutro",0.0334,0.504,0.795
+"Q3: change, NP vs no NP","Eosino",0,1,1
+"Q4: NP vs no NP, second sample","B",0.0161,0.0252,0.0882
+"Q4: NP vs no NP, second sample","NK",-0.0214,0.0235,0.0882
+"Q4: NP vs no NP, second sample","CD4T",0.0154,0.831,0.831
+"Q4: NP vs no NP, second sample","CD8T",0.0017,0.82,0.831
+"Q4: NP vs no NP, second sample","Mono",-0.0094,0.239,0.541
+"Q4: NP vs no NP, second sample","Neutro",0.0222,0.513,0.718
+"Q4: NP vs no NP, second sample","Eosino",0,0.309,0.541
