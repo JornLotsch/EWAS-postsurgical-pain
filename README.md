@@ -136,7 +136,7 @@ This repository is intended for inspection of the computational pipeline and, gi
 
 Lötsch J, Kaunisto MA, XXX, Himmelspach A, Kalso E.
 Preoperative blood DNA methylation shows no clear predictive signal for neuropathic pain, while postoperative changes may reflect blood-cell composition shifts.
-XXX, 2027 (submitted).
+XXX, 2027 (in preparation).
 
 ---
 
