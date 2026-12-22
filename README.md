@@ -1,4 +1,4 @@
-# Blood DNA Methylation and Neuropathic Pain after Breast Cancer Surgery: Analysis Companion
+# Blood DNA Methylation and Neuropathic Pain after Breast Cancer Surgery
 
 This repository contains the custom R code used to perform the computational analyses reported in the accompanying manuscript on blood DNA methylation before and after breast cancer surgery and its relation to postoperative neuropathic pain.
 
@@ -144,7 +144,7 @@ This repository is intended for inspection of the computational pipeline and, gi
 ## Citation
 
 Lötsch J, Kaunisto MA, XXX, Himmelspach A, Kalso E.
-Preoperative blood DNA methylation shows no clear predictive signal for neuropathic pain, while postoperative changes may reflect blood-cell composition shifts.
+Blood DNA methylation changes after breast cancer surgery but does not predict neuropathic pain after surgical nerve injury: a longitudinal epigenome-wide study.
 XXX, 2027 (in preparation).
 
 ---
