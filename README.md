@@ -144,7 +144,7 @@ This repository is intended for inspection of the computational pipeline and, gi
 ## Citation
 
 Lötsch J, Kaunisto MA, XXX, Himmelspach A, Kalso E.
-Blood DNA methylation changes after breast cancer surgery but does not predict neuropathic pain after surgical nerve injury: a longitudinal epigenome-wide study.
+Blood DNA methylation changes after breast cancer surgery but provides no preoperative marker of neuropathic pain after surgical nerve injury: a longitudinal epigenome-wide study.
 XXX, 2027 (in preparation).
 
 ---
