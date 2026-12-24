@@ -67,20 +67,17 @@ Because predictive modeling and statistical hypothesis testing require different
 ```text
 .
 ├── README.md
-├── R/
-│   ├── main_HelsinkiEpigenetics.R
-│   ├── read_and_sort_data.R
-│   ├── eliminate_Y_chromosomal_sites.R
-│   ├── preprocess_and_filter_variables.R
-│   ├── PLS_DA_EWAS.R
-│   ├── Boruta_RF_HelsinkiEpigenetics.R
-│   ├── Association_Q1_Q4_HelsinkiEpigenetics.R
-│   ├── eoigenetics_hits_sensitivity_analysis.R
-│   ├── Annotation_Enrichment_Q2_HelsinkiEpigenetics.R
-│   └── Batch_check_HelsinkiEpigenetics.R
-└── results/
-    ├── aggregated output CSV files
-    └── generated figures
+└── R/
+    ├── main_HelsinkiEpigenetics.R
+    ├── read_and_sort_data.R
+    ├── eliminate_Y_chromosomal_sites.R
+    ├── preprocess_and_filter_variables.R
+    ├── PLS_DA_EWAS.R
+    ├── Boruta_RF_HelsinkiEpigenetics.R
+    ├── Association_Q1_Q4_HelsinkiEpigenetics.R
+    ├── eoigenetics_hits_sensitivity_analysis.R
+    ├── Annotation_Enrichment_Q2_HelsinkiEpigenetics.R
+    └── Batch_check_HelsinkiEpigenetics.R
 ```
 
 ---
